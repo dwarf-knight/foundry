@@ -1,0 +1,26 @@
+Python: 
+.venv/ 
+__pycache__/ 
+*.pyc
+.pytest_cache/ 
+.mypy_cache/
+.ruff_cache/ 
+*.egg-info/
+
+Node / Vite: 
+node_modules/ 
+dist/ 
+.tmp/ 
+*.tsbuildinfo
+
+Env & secrets: 
+.env
+.env.* 
+*.pem 
+*.key 
+(keep .env.example if you want)
+
+OS/Editor: 
+.DS_Store 
+.vscode/ 
+.idea/
